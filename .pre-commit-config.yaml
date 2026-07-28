@@ -13,6 +13,6 @@ repos:
         types: [text]
       - id: semgrep
         name: Semgrep Scan
-        entry: semgrep --config shopping-assistant/.semgrep/rules.yaml --error
+        entry: semgrep --config .semgrep/rules.yaml --error
         language: system
         types: [python]
